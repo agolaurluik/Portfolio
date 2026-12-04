@@ -18,7 +18,7 @@ import signal1 from "./assets/signal1.png";
 import signal2 from "./assets/signal2.png";
 
 import winglink1 from "./assets/winglink1.png";
- 
+
 // Tech logos
 import reactLogo from "./assets/react.svg";
 import typescriptLogo from "./assets/typescript.svg";
@@ -46,8 +46,8 @@ const projects = [
     title: "Realtime-Whiteboard",
     images: [whiteboardPic, whiteboardPic2],
     description:
-      "A realtime collaborative whiteboard built with Canvas and WebSockets. Users can create and manipulate different objects, draw freely, add text, and collaborate on the same board with other users in real time. The project focuses on keeping changes synchronized between clients while allowing users to work independently without overwriting each other's changes. Built by me and Rando Viimne.",
-    technologies: ["React", "TypeScript", "Canvas", "WebSockets"],
+      "A realtime collaborative whiteboard built with Canvas and WebSockets. Users can create and manipulate objects, draw freely, add text, and chat while working together on the same board. A Gemini AI tool helps users create content on the board. Changes stay synchronized across clients so people can work independently without overwriting each other's work. Developed as a team project.",
+    technologies: ["React", "TypeScript", "Canvas", "WebSockets", "Gemini AI"],
     github: "https://github.com/RandoVi/Realtime-Whiteboard",
     // live: "https://project.com",
   },
@@ -72,7 +72,7 @@ const projects = [
     title: "Browser Sumo Game",
     images: [sumo1, sumo2],
     description:
-      "A browser-based multiplayer sumo game with physics-based movement and realtime player synchronization. Instead of traditional four-directional movement, players control their characters through physics-based movement and collisions. Built by me, Rando Viimne, and Jaanus Lille.",
+      "A browser-based multiplayer sumo game with physics-based movement and realtime player synchronization. Instead of traditional four-directional movement, players control their characters through physics-based movement and collisions. Developed as a team project.",
     technologies: [
       "TypeScript",
       "React",
@@ -87,7 +87,7 @@ const projects = [
     title: "Signal",
     images: [signal1, signal2],
     description:
-      "A 2D side-scrolling platformer developed for a game jam. You play as a damaged robot that awakens in a world on the brink of destruction, missing one of its arms but still carrying a single command: save humanity. Your objective is to reach a distant skyscraper and activate a signal that could change the fate of the world.",
+      "A 2D side-scrolling platformer developed as a team project for a game jam. You play as a damaged robot that awakens in a world on the brink of destruction, missing one of its arms but still carrying a single command: save humanity. Your objective is to reach a distant skyscraper and activate a signal that could change the fate of the world.",
     technologies: ["Godot", "GDScript"],
     itch: "https://agolaurluik.itch.io/signal",
   },
@@ -96,7 +96,7 @@ const projects = [
     title: "WingLINK",
     images: [winglink1],
     description:
-      "A social networking platform designed to help people discover and connect with others based on shared interests, personality, and location. Users can create profiles, discover potential connections within a selected distance, send connection requests, and communicate through realtime chat.",
+      "A social networking platform developed as a team project to help people discover and connect with others based on shared interests, personality, and location. Users can create profiles, discover potential connections within a selected distance, send connection requests, and communicate through realtime chat.",
     technologies: [
       "React",
       "Java",
@@ -139,7 +139,7 @@ const translations = {
 
     currently: "CURRENTLY",
     currentlyText:
-      "I'm focused on improving user experience and interface design in my Whiteboard project, and I'm also exploring options for implementing AI features into the project. Additionally, I'm actively seeking new opportunities to further develop my skills.",
+      "I'm improving the user experience and interface design of my Whiteboard project, which now includes a Gemini AI creation tool and chat. I'm also seeking new opportunities to further develop my skills.",
 
     hackathons: "HACKATHONS",
     hackathonsText:
@@ -160,7 +160,7 @@ const translations = {
       {
         title: "Realtime-Whiteboard",
         description:
-          "A realtime collaborative whiteboard built with Canvas and WebSockets. Users can create and manipulate different objects, draw freely, add text, and collaborate on the same board with other users in real time. The project focuses on keeping changes synchronized between clients while allowing users to work independently without overwriting each other's changes. Built by me and Rando Viimne.",
+          "A realtime collaborative whiteboard built with Canvas and WebSockets. Users can create and manipulate objects, draw freely, add text, and chat while working together on the same board. A Gemini AI tool helps users create content on the board. Changes stay synchronized across clients so people can work independently without overwriting each other's work. Developed as a team project.",
       },
       {
         title: "E-commerce Platform",
@@ -170,17 +170,17 @@ const translations = {
       {
         title: "Browser Sumo Game",
         description:
-          "A browser-based multiplayer sumo game with physics-based movement and realtime player synchronization. Instead of traditional four-directional movement, players control their characters through physics-based movement and collisions. Built by me, Rando Viimne, and Jaanus Lille.",
+          "A browser-based multiplayer sumo game with physics-based movement and realtime player synchronization. Instead of traditional four-directional movement, players control their characters through physics-based movement and collisions. Developed as a team project.",
       },
       {
         title: "Signal",
         description:
-          "A 2D side-scrolling platformer developed for a game jam. You play as a damaged robot that awakens in a world on the brink of destruction, missing one of its arms but still carrying a single command: save humanity. Your objective is to reach a distant skyscraper and activate a signal that could change the fate of the world.",
+          "A 2D side-scrolling platformer developed as a team project for a game jam. You play as a damaged robot that awakens in a world on the brink of destruction, missing one of its arms but still carrying a single command: save humanity. Your objective is to reach a distant skyscraper and activate a signal that could change the fate of the world.",
       },
-            {
+      {
         title: "WingLINK",
         description:
-          "A social networking platform designed to help people discover and connect with others based on shared interests, personality, and location. Users can create profiles, discover potential connections within a selected distance, send connection requests, and communicate through realtime chat.",
+          "A social networking platform developed as a team project to help people discover and connect with others based on shared interests, personality, and location. Users can create profiles, discover potential connections within a selected distance, send connection requests, and communicate through realtime chat.",
       },
     ],
   },
@@ -203,7 +203,7 @@ const translations = {
 
     currently: "PRAEGU",
     currentlyText:
-      "Keskendun oma Whiteboardi projektis kasutajakogemuse ja kasutajaliidese parandamisele ning uurin ka võimalusi AI-funktsioonide lisamiseks. Lisaks otsin aktiivselt uusi võimalusi oma oskuste edasiarendamiseks.",
+      "Parandan oma Whiteboardi projekti kasutajakogemust ja kasutajaliidest. Projektis on nüüd Gemini AI abil tahvlile sisu loomise tööriist ning vestlus. Otsin ka uusi võimalusi oma oskuste edasiarendamiseks.",
 
     hackathons: "HÄKATONID",
     hackathonsText:
@@ -224,27 +224,27 @@ const translations = {
       {
         title: "Realtime-Whiteboard",
         description:
-          "Reaalajas koostööd võimaldav tahvel, mis on ehitatud Canvas'e ja WebSocketite abil. Kasutajad saavad luua ja muuta erinevaid objekte, vabalt joonistada, lisada teksti ning töötada sama tahvli kallal teiste kasutajatega reaalajas. Projekti üks peamisi eesmärke on hoida muudatused erinevate klientide vahel sünkroonis, võimaldades kasutajatel samal ajal iseseisvalt töötada ilma üksteise muudatusi üle kirjutamata. Projekti arendasime koos Rando Viimsega.",
+          "Reaalajas koostööd võimaldav tahvel, mis on ehitatud Canvas'e ja WebSocketite abil. Kasutajad saavad luua ja muuta objekte, vabalt joonistada, lisada teksti ning tahvlil koos töötades vestelda. Gemini AI tööriist aitab tahvlile sisu luua. Muudatused püsivad kasutajate vahel sünkroonis, nii et igaüks saab töötada teiste tehtut üle kirjutamata. Valmis meeskonnaprojektina.",
       },
       {
         title: "E-poe platvorm",
         description:
-          "Täisfunktsionaalne e-poe rakendus, mille arendasin iseseisva projektina. Rakendus sisaldab toodete sirvimist ja filtreerimist, kasutajate ja külaliste ostukorve, Google OAuth autentimist, tellimuste töötlemist, Stripe'i makseid ning administraatori vaadet.",
+          "Iseseisva projektina loodud täisfunktsionaalne e-poe rakendus. Rakendus sisaldab toodete sirvimist ja filtreerimist, kasutajate ja külaliste ostukorve, Google OAuth autentimist, tellimuste töötlemist, Stripe'i makseid ning administraatori vaadet.",
       },
       {
         title: "Brauseri Sumo mäng",
         description:
-          "Veebipõhine mitme mängijaga sumomäng, mis kasutab füüsikapõhist liikumist ja mängijate reaalajas sünkroniseerimist. Traditsioonilise neljasuunalise liikumise asemel põhineb mäng tegelaste füüsikal, liikumisel ja kokkupõrgetel. Projekti arendasime koos Rando Viimse ja Jaanus Lillega.",
+          "Veebipõhine mitme mängijaga sumomäng, mis kasutab füüsikapõhist liikumist ja mängijate reaalajas sünkroniseerimist. Traditsioonilise neljasuunalise liikumise asemel põhineb mäng tegelaste füüsikal, liikumisel ja kokkupõrgetel. Valmis meeskonnaprojektina.",
       },
       {
         title: "Signal",
         description:
-          "2D külgvaates platvormimäng, mis on loodud mänguarenduse häkatoni raames. Mängid kahjustatud robotina, kes ärkab maailmas, mis on hävimise äärel. Üks käsi on puudu, kuid alles on jäänud üks käsk: päästa inimkond. Sinu ülesanne on jõuda kaugel asuva pilvelõhkujani ja aktiveerida signaal, mis võib muuta maailma saatust.",
+          "2D külgvaates platvormimäng, mis valmis meeskonnaprojektina mänguarenduse häkatoni raames. Mängid kahjustatud robotina, kes ärkab maailmas, mis on hävimise äärel. Üks käsi on puudu, kuid alles on jäänud üks käsk: päästa inimkond. Sinu ülesanne on jõuda kaugel asuva pilvelõhkujani ja aktiveerida signaal, mis võib muuta maailma saatust.",
       },
       {
         title: "WingLINK",
         description:
-          "Sotsiaalvõrgustiku platvorm, mis aitab inimestel avastada ja ühenduda teistega, kellel on sarnased huvid, isiksus ja asukoht. Kasutajad saavad luua profiile, leida potentsiaalseid kontakte valitud kaugusel, saata ühenduse taotlusi ja suhelda reaalajas vestluse kaudu.",
+          "Meeskonnaprojektina loodud sotsiaalvõrgustiku platvorm, mis aitab inimestel avastada ja ühenduda teistega, kellel on sarnased huvid, isiksus ja asukoht. Kasutajad saavad luua profiile, leida potentsiaalseid kontakte valitud kaugusel, saata ühenduse taotlusi ja suhelda reaalajas vestluse kaudu.",
       }
     ],
   },
@@ -545,23 +545,23 @@ export default function PortfolioPage() {
 
         <div className="contact-list">
           <div className="contact-links">
-            <a >
+            <button
+              type="button"
+              className="contact-card"
+              onClick={handleCopyEmail}
+              title="Click to copy email"
+            >
               <span className="contact-label text-label">
                 {t.email}
               </span>
 
-              <span
-                className="contact-value"
-                onClick={handleCopyEmail}
-                role="button"
-                tabIndex={0}
-                title="Click to copy email"
-              >
+              <span className="contact-value">
                 {copied ? "Copied!" : "ago.laur@gmail.com"}
               </span>
-            </a>
+            </button>
 
             <a
+              className="contact-card"
               href="https://www.linkedin.com/in/ago-laur-luik-3a938437a/"
               target="_blank"
               rel="noopener noreferrer"
@@ -576,7 +576,12 @@ export default function PortfolioPage() {
             </a>
 
             <a
-              href="https://docs.google.com/document/d/197vtPnk_0u667A93028na5o_3S0T2Zbnf4FK0sjsPYo/edit?usp=sharinghttps://docs.google.com/document/d/e/2PACX-1vQbypKC7WB8ibHJ8h0YopDtJR2pDXcDvQs1xReaoPOVn7A7-csctxhkI1_bgaIP9jJIu8LNiEQwQ3Dd/pub"
+              className="contact-card"
+              href={
+                language === "en"
+                  ? "https://docs.google.com/document/d/e/2PACX-1vTmGiVFaUUQCs7Hhr40b_pIChbsVvD8_eErGpKevbJc3cvz1BCJmZGms2sB__8_9vP8JcYyvDRhbAS1/pub"
+                  : "https://docs.google.com/document/d/e/2PACX-1vQbypKC7WB8ibHJ8h0YopDtJR2pDXcDvQs1xReaoPOVn7A7-csctxhkI1_bgaIP9jJIu8LNiEQwQ3Dd/pub"
+              }
               target="_blank"
               rel="noopener noreferrer"
             >

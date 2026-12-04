@@ -1344,21 +1344,23 @@ h6 {
   row-gap: 80px;
 }
 
-.contact-links a {
+.contact-card {
   position: relative;
 
   display: flex;
   flex-direction: column;
   justify-content: center;
+  text-align: left;
 
   max-height: 140px;
   min-height: 140px;
-  min-width: 180px;
+  min-width: 0;
 
   padding: 32px 40px;
 
   text-decoration: none;
   color: var(--text-dark);
+  cursor: pointer;
 
   background: var(--intro-background);
 
@@ -1376,10 +1378,15 @@ h6 {
     background 180ms ease;
 }
 
-.contact-links a:hover {
+.contact-card:hover {
   transform: translateY(-6px);
 
   background: var(--primary);
+}
+
+.contact-card:focus-visible {
+  outline: 3px solid var(--text-dark);
+  outline-offset: 4px;
 }
 
 .contact-label {
@@ -1404,7 +1411,7 @@ h6 {
   text-decoration: underline;
 }
 
-.contact-links a:hover .contact-value {
+.contact-card:hover .contact-value {
   color: var(--text);
 }
 
@@ -1867,7 +1874,7 @@ h6 {
     row-gap: 50px;
   }
 
-  .contact-links a {
+  .contact-card {
     min-height: 130px;
     max-height: 130px;
 
@@ -2293,7 +2300,7 @@ h6 {
     row-gap: 25px;
   }
 
-  .contact-links a {
+  .contact-card {
     width: 100%;
 
     min-height: 120px;
